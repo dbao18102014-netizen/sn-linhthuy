@@ -1,6 +1,5 @@
 import os
 import streamlit as st
-from pyngrok import ngrok
 
 # 1. BẮT BỤC: st.set_page_config phải là lệnh Streamlit đầu tiên
 st.set_page_config(
